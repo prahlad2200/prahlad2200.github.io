@@ -1,781 +1,361 @@
 <!DOCTYPE html>
-<!--[if lt IE 7 ]><html class="ie ie6" lang="en"> <![endif]-->
-<!--[if IE 7 ]><html class="ie ie7" lang="en"> <![endif]-->
-<!--[if IE 8 ]><html class="ie ie8" lang="en"> <![endif]-->
-<!--[if (gte IE 9)|!(IE)]><!-->
-<html lang="zxx">
-<!--<![endif]-->
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, maximum-scale=1, initial-scale=1, user-scalable=0">
-    <meta name="keywords" content="">
-    <meta name="description" content="Software Engineer | Web Developer">
-    <title>Prahlad Makwana - Software Engineer</title>
-    <!--Favicon-->
-    <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png"/>
-    <!--Bootstrap CSS-->
-    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.css">
-    <!--Owl Carousel CSS-->
-    <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.min.css">
-    <!--Magnific PopUp CSS-->
-    <link rel="stylesheet" type="text/css" href="assets/css/magnific-popup.css">
-    <!--Icofont CSS-->
-    <link rel="stylesheet" type="text/css" href="assets/css/icofont.css">
-    <!--Animated Headline CSS-->
-    <link rel="stylesheet" type="text/css" href="assets/css/animated-headline.css">
-    <!--Animate CSS-->
-    <link rel="stylesheet" type="text/css" href="assets/css/animate.css">
-    <!--Bootsnav CSS-->
-    <link rel="stylesheet" type="text/css" href="assets/css/bootsnav.css">
-   
-    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prahlad Makwana | Software Engineer &amp; Web Developer</title>
+<meta name="description" content="Portfolio of Prahlad Makwana, a software engineer and web developer in Ahmedabad, India, with 10+ years of experience in PHP, Laravel, Node.js, React, MySQL and payment and CRM integrations.">
+<meta property="og:title" content="Prahlad Makwana | Software Engineer &amp; Web Developer">
+<meta property="og:description" content="Web applications, admin backends, payment and CRM integrations and mobile APIs.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Palette: graphite ink, warm paper text, one signal color (mint) and one secondary (amber).
+   Layout: single column hero, asymmetric split sections, numbered service index. */
+:root{
+  --ink:#0d0f12;
+  --panel:#161a20;
+  --line:#2a303a;
+  --paper:#efeae0;
+  --muted:#9aa3b2;
+  --mint:#6ff2c6;
+  --amber:#ffb45c;
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  color-scheme: dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-    <!--Modanizr JS-->
-    <script src="assets/js/modernizr.custom.js"></script>
-    <!--[if IE]>
-    <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
-    <!--Main CSS-->
-    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:500;text-wrap:balance;line-height:1.1}
+p{max-width:65ch}
+.label{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
 
-    <!--Responsive CSS-->
-    <link rel="stylesheet" type="text/css" href="assets/css/responsive.css">
-    <link href="https://fonts.googleapis.com/css2?family=Oleo+Script+Swash+Caps:wght@400;700&display=swap" rel="stylesheet">
+/* Top bar */
+.top{position:sticky;top:0;z-index:10;background:rgba(13,15,18,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font:600 15px var(--body);text-decoration:none;letter-spacing:.02em}
+.brand span{color:var(--mint)}
+.nav{display:flex;gap:22px}
+.nav a{font-size:14px;color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--paper)}
+@media (max-width:640px){.nav a:not(.keep){display:none}}
 
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-53527461-3"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+/* Hero */
+.hero{padding:96px 0 84px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(44px,8vw,96px);font-weight:300;letter-spacing:-.02em;margin:22px 0 28px}
+.hero h1 em{font-style:italic;color:var(--mint)}
+.hero .lede{font-size:clamp(18px,2.1vw,21px);color:#cfd5de;max-width:52ch}
+.hero .meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.chip{font:400 13px var(--mono);border:1px solid var(--line);padding:8px 12px;border-radius:999px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.btn{font:600 15px var(--body);text-decoration:none;padding:13px 20px;border-radius:6px;border:1px solid var(--mint);color:var(--ink);background:var(--mint)}
+.btn.ghost{background:transparent;color:var(--paper);border-color:var(--line)}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost:hover{border-color:var(--muted)}
 
-    gtag('config', 'UA-53527461-3');
-    </script>
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+.stat{padding:40px 24px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:300 clamp(40px,5vw,56px)/1 var(--display);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:10px;color:var(--muted);font-size:15px}
+@media (max-width:640px){.stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}}
 
+/* Sections */
+section{padding:110px 0;border-bottom:1px solid var(--line)}
+.head{display:grid;grid-template-columns:200px 1fr;gap:24px;margin-bottom:56px}
+.head h2{font-size:clamp(32px,4.4vw,48px);font-weight:400}
+@media (max-width:760px){.head{grid-template-columns:1fr;gap:12px}}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about p+p{margin-top:18px}
+.about p{color:#cfd5de}
+@media (max-width:760px){.about{grid-template-columns:1fr;gap:24px}}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:28px}
+.card h3{font-size:22px;margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.tags li{font:400 14px var(--body);padding:6px 11px;background:var(--ink);border:1px solid var(--line);border-radius:6px;color:#dfe4ea}
+@media (max-width:760px){.skills{grid-template-columns:1fr}}
+
+/* Services index */
+.index{list-style:none;border-top:1px solid var(--line)}
+.index li{display:grid;grid-template-columns:70px 1fr;gap:20px;padding:30px 0;border-bottom:1px solid var(--line)}
+.index .n{font:400 14px var(--mono);color:var(--amber);padding-top:6px}
+.index h3{font-size:clamp(24px,3vw,30px);font-weight:400;margin-bottom:10px}
+.index p{color:var(--muted)}
+@media (max-width:640px){.index li{grid-template-columns:1fr;gap:6px}}
+
+/* Experience note */
+.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stack .card p{color:var(--muted);font-size:15px}
+.stack .card h3{font-size:20px}
+@media (max-width:760px){.stack{grid-template-columns:1fr}}
+
+/* Contact */
+.contact{padding:120px 0}
+.contact h2{font-size:clamp(40px,7vw,80px);font-weight:300;letter-spacing:-.02em}
+.contact h2 em{color:var(--mint);font-style:italic}
+.links{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:18px}
+.links a:hover .arrow{transform:translateX(4px);color:var(--mint)}
+.links small{display:block;font:400 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.arrow{color:var(--muted);transition:transform .2s,color .2s}
+.links a:nth-child(odd){padding-right:24px;border-right:1px solid var(--line)}
+.links a:nth-child(even){padding-left:24px}
+@media (max-width:640px){.links{grid-template-columns:1fr}.links a:nth-child(n){padding:22px 0;border-right:0}}
+
+footer{padding:28px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
 </head>
-
 <body>
-    <!--Start Preloader-->
-    <div class="site-preloader">
-        <div class="spinner">
-            <div class="double-bounce1"></div>
-            <div class="double-bounce2"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Prahlad<span>.</span>dev</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#services">Services</a>
+      <a href="#contact" class="keep">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <p class="label">Software Engineer &amp; Web Developer</p>
+      <h1>Prahlad Makwana builds <em>systems</em> that run the business behind the website.</h1>
+      <p class="lede">I design and build web applications, admin backends, payment and CRM integrations, and mobile APIs. Based in Ahmedabad, India, working with clients in the US, Germany and beyond.</p>
+      <div class="meta">
+        <span class="chip">Ahmedabad, India</span>
+        <span class="chip">PHP · Laravel · Node.js · React</span>
+      </div>
+      <div class="btns">
+        <a class="btn" href="#contact">Hire me for your project</a>
+        <a class="btn ghost" href="assets/cv.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>10+</b><span>Years of professional web development</span></div>
+    <div class="stat"><b>30+</b><span>Websites built and delivered</span></div>
+    <div class="stat"><b>6+</b><span>Payment, CRM and claims platforms integrated</span></div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">01 · About</p>
+        <h2>Engineering that holds up after launch.</h2>
+      </div>
+      <div class="about">
+        <div>
+          <p>I have spent more than ten years building websites and web applications. Most of my work involves the parts a visitor never sees: databases, admin panels, order and client workflows, and the connections between a site and the services a business depends on.</p>
+          <p>I have built integrations for social, payment, claims and marketing platforms, including Ontraport, HubSpot, Razorpay, PayPal, JusPay and Medicare claiming. I have also worked on WordPress and NationBuilder sites, and on custom MVC applications in CodeIgniter and Laravel.</p>
         </div>
+        <div>
+          <p>I care about clear code, sensible database design and handover that the next developer can follow.</p>
+          <p>Clients have praised the quality of my work and how easy I am to communicate with.</p>
+        </div>
+      </div>
     </div>
-    <!--End Preloader-->
+  </section>
 
-    <!--Start Body Wrap-->
-    <div id="body-wrap">
-        <!--Start Header-->
-        <header id="header">
-            <nav class="navbar navbar-default bootsnav" data-spy="affix" data-offset-top="10">
-                <!--Start Container-->
-                <div class="container">
-                    <!-- Start Header Navigation -->
-                    <div class="navbar-header">
-                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
-                            <i class="icofont icofont-navigation-menu"></i>
-                        </button>
-                        <a class="navbar-brand mytext-logo" href="index.html"><span class="part-1">P</span><span class="part-2">m</span></span></a>
-                    </div>
-                    <!-- End Header Navigation -->
-
-                    <!-- Collect the nav links, forms, and other content for toggling -->
-                    <div class="collapse navbar-collapse" id="navbar-menu">
-                        <ul class="nav navbar-nav navbar-right" data-in="fadeIn" data-out="fadeOut">
-                            <li class="active"><a href="#header">Home</a></li>
-                            <li><a href="#about-area">About</a></li>
-                            <li><a href="#skill-area">Skills</a></li>
-                            <li><a href="#services-area">Services</a></li>
-                            <!-- <li><a href="#portfolio-area">Portfolio</a></li> -->
-                            <li><a href="#testimonial-area">Testimonial</a></li>
-                            <!-- <li><a href="#blog-area">Blog</a></li> -->
-                            <li><a href="#contact-area">Contact</a></li>
-                        </ul>
-                    </div>
-                    <!-- /.navbar-collapse -->
-                </div>
-                <!--End Container-->
-            </nav>
-            <div class="clearfix"></div>
-        </header>
-        <!--End Header-->
-
-        <!--Start Welcome Area-->
-        <section id="welcome-area">
-            <!--Start Container-->
-            <div class="container">
-                <!--Start Row-->
-                <div class="row">
-                    <!--Start Welcome Image-->
-                    <div class="col-sm-6">
-                        <div class="welcome-img">
-                            <img src="assets/images/man.png" class="img-responsive" alt="Image">
-                        </div>
-                    </div>
-                    <!--End Welcome Image-->
-
-                    <!--Start Welcome Content-->
-                    <div class="col-sm-6">
-                        <div class="welcome-content animated zoomIn">
-                            <h1>Hi! I'm Prahlad</h1> 
-                            <h3>Web Developer based in Ahmedabad</h3> 
-                            <h6> I'm working as a professional web developer for the last 8+ years.</h6>
-                            <div class="welcome-btn">
-                                <a href="https://wa.me/919725114483?text=Hey+Prahlad%2C+I+would+like+to+work+with+you%21%21">Hire Me</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!--End Welcome Content-->
-                </div>
-                <!--End Row-->
+  <section id="experience">
+    <style>
+      .tl{list-style:none;border-top:1px solid var(--line)}
+      .tl li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:30px 0;border-bottom:1px solid var(--line)}
+      .tl .when{font:400 14px var(--mono);color:var(--muted);padding-top:4px}
+      .tl h3{font-size:24px;font-weight:400;margin-bottom:6px}
+      .tl .org{color:var(--amber);font-size:15px;margin-bottom:10px}
+      .tl .sk{color:var(--muted);font-size:15px}
+      .edu{margin-top:64px}
+      .edu h3{font-size:22px;font-weight:400;margin-bottom:14px}
+      @media (max-width:640px){.tl li{grid-template-columns:1fr;gap:6px}}
+    </style>
+    <div class="wrap">
+      <div class="head">
+        <p class="label">02 · Experience</p>
+        <h2>Where I've worked.</h2>
+      </div>
+      <ol class="tl">
+        <li>
+          <div class="when">Oct 2024 – Present<br>2 yrs 3 mos</div>
+          <div>
+            <h3>Senior Software Developer</h3>
+            <p class="org">Pluckk · Full-time · Ahmedabad, India (on-site)</p>
+            <p class="sk">Node.js, MySQL and more</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Aug 2015 – Sep 2024<br>9 yrs 2 mos</div>
+          <div>
+            <h3>Senior Software Developer</h3>
+            <p class="org">Jetbro · Ahmedabad, India (on-site)</p>
+            <p class="sk">JavaScript, Web Services, Git, Docker, Big Data and more</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Jun 2013 – Jul 2015<br>2 yrs 2 mos</div>
+          <div>
+            <h3>Junior Programmer</h3>
+            <p class="org">Thakker Technologies · Full-time · Ahmedabad, Gujarat</p>
+            <p class="sk">JavaScript and more</p>
+          </div>
+        </li>
+        <li>
+          <div class="when">Feb 2013 – Apr 2013<br>3 mos</div>
+          <div>
+            <h3>Project Training</h3>
+            <p class="org">NicheTech · Ahmedabad</p>
+            <p class="sk">MSc.IT project training in PHP</p>
+          </div>
+        </li>
+      </ol>
+      <div class="edu">
+        <h3>Education</h3>
+        <ol class="tl">
+          <li>
+            <div class="when">2011 – 2013</div>
+            <div>
+              <h3>MSc.IT</h3>
+              <p class="org">KSV University, Department of Computer Science, Gandhinagar</p>
+              <p class="sk">Grade: 8.52 CPI</p>
             </div>
-            <!--End Container-->
-        </section>
-        <!--End Welcome Area-->
-
-        <!--Start About Area-->
-        <section id="about-area" class="bg-gray">
-            <!--Start Container-->
-            <div class="container">
-                <!--Start Heading-->
-                <div class="heading text-center">
-                    <h2>About Me</h2>
-                </div>
-                <!--End Heading-->
-
-                <!--Start Row-->
-                <div class="row">
-                    <!--Start About Content-->
-                    <div class="col-sm-6">
-                        <div class="about-content">
-                            <p>I'm a web developer, working as a web developer since <strong>last 8+ years</strong>. I have experience of <strong>30+ web site development</strong>.</p>
-
-                            <p>I using <strong>HTML/JavaScript</strong> page designing, <strong>MySQL</strong> database design, and <strong>PHP</strong> Programing language. I have work experience of <strong>APIs integration</strong> like Social API, Payment API, Claiming API, Ontraport Contact API, HubSpot API.</p>
-                                
-                            <p>I have worked in <strong>WordPress</strong>, <strong> NationBuilder</strong>  liquid framework, MVC framework <strong> Codignator, Laravel</strong> , and another custom framework.</p>
-                            <p class="cv-link"><a href="assets/cv.pdf" download>Download My CV</a></p>
-                        </div>
-                    </div>
-                    <!--End About Content-->
-
-                    <!--Start About Contact Info-->
-                    <div class="col-sm-6">
-                        <div class="about-contact-info">
-                            <p><span><i class="icofont icofont-email"></i> Email Me : </span><a href="mailto:prahlad2200@gmail.com"><strong>prahlad2200@gmail.com</strong></a></p>
-                            <p><span><i class="icofont icofont-phone"></i> Call Me : </span><strong>+ 91 972511 4483</strong></p>
-                            <p><span><i class="icofont icofont-social-google-map"></i> Address : </span> Ahmedabad, INDIA.</p>
-                        </div>
-                        <div class="about-social">
-                            <h5>Follow Me :</h5>
-                            <ul>
-  
-                                <li><a target="_blank" href="https://wa.me/919725114483?text=Hey+Prahlad%2C+I+would+like+to+work+with+you%21%21"><i class="icofont icofont-brand-whatsapp"></i></a></li>
-                                <li><a target="_blank" href="https://www.facebook.com/prahlad.makawana"><i class="icofont icofont-social-facebook"></i></a></li> 
-                                <li><a target="_blank" href="https://www.linkedin.com/in/prahlad-makwana-3b858767/"><i class="icofont icofont-brand-linkedin"></i></a></li>
-                                <li><a target="_blank" href="https://www.fiverr.com/pmakwana0203?up_rollout=true" class="icofont"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g id="navigation"><g id="fiverr_logo"  ><g id="logo">
-                                    <path d="M16.7 5.3C18.1 5.3 19.3 4.1 19.3 2.7 19.3 1.2 18.1 0 16.7 0 15.3 0 14.1 1.2 14.1 2.7 14.1 4.1 15.3 5.3 16.7 5.3" id="Fill-6">
-                                    </path>
-                                    <path d="M19.4 7L7.5 7 7.5 6.3C7.5 4.7 9.1 4.7 9.8 4.7 10.7 4.7 11.1 4.8 11.1 4.8L11.1 0.5C11.1 0.5 10.3 0.3 9.2 0.3 6.8 0.3 2.2 1 2.2 6.4L2.2 7 0 7 0 11 2.2 11 2.2 19.4 0.2 19.4 0.2 23.4 9.9 23.4 9.9 19.4 7.5 19.4 7.5 11 14 11 14 19.4 12 19.4 12 23.4 21.4 23.4 21.4 19.4 19.4 19.4 19.4 7Z" id="Fill-8"></path> 
-                                    </g></g></g></svg></a></li>
-                            </ul>
-                        </div>
-                    </div>
-                    <!--End About Contact Info-->
-                </div>
-                <!--End Row-->
+          </li>
+          <li>
+            <div class="when">Jul 2008 – Apr 2011</div>
+            <div>
+              <h3>BSc IT, Information Technology</h3>
+              <p class="org">Saurashtra University, MP Vora Commerce College, Wadhwan</p>
+              <p class="sk">Grade: 54.13%</p>
             </div>
-            <!--End Container-->
-        </section>
-        <!--End About Area-->
-
-        <!--Start Skill Area-->
-        <section id="skill-area">
-            <!--Start Container-->
-            <div class="container">
-                <!--Start Heading-->
-                <div class="heading text-center">
-                    <h2>Key Skills</h2>
-                </div>
-                <!--End Heading-->
-
-                <div class="row">
-                    <div class="col-sm-12">
-                        <div class="skill-lists">
-                            <div class="skill-item">Core PHP</div>
-                            <div class="skill-item">JavaScript</div>
-                            <div class="skill-item">jQuery</div>
-                            <div class="skill-item">Node.js</div>
-                            <div class="skill-item">Express.js</div>
-                            <div class="skill-item">React.js</div>
-                            <div class="skill-item">Next.js</div>
-                            <div class="skill-item">CodeIgniter</div>
-                            <div class="skill-item">MySQL</div>
-                            <div class="skill-item">MongoDB</div>
-                            <div class="skill-item">HTML, CSS</div>
-                            <div class="skill-item">WordPress</div>
-                            <div class="skill-item">NationBuilder</div>
-                        </div>
-                    </div>
-                </div> 
-                <div class="heading text-center skill-area-other-title">
-                    <h2>Other Skills / Tools</h2>
-                </div>
-                <div class="row">
-                    <div class="col-sm-12">
-                        <div class="skill-lists">                            
-                            <div class="skill-item">CodeIgniter</div>
-                            <div class="skill-item">Laravel</div>
-                            <div class="skill-item">Payment Geteway integration</div>
-                            <div class="skill-item">Database Design</div>
-                            <div class="skill-item">BigQuery</div>
-                            <div class="skill-item">Git</div>
-                            <div class="skill-item">GitHub, Bitbucket</div>
-                            <div class="skill-item">JIRA, Trello</div>
-                            <div class="skill-item">AWS EC2, S3, SES, CloudFront</div>
-                            <div class="skill-item">Ontraport API</div>
-                            <div class="skill-item">Medicare Claiming API</div>
-                            <div class="skill-item">JusPay API</div>
-                            <div class="skill-item">Razorpay API</div>
-                            <div class="skill-item">PayPal API</div>
-                        </div>
-                    </div>
-                </div>
-                        
-                <!--Start Row-->
-                <!-- <div class="row">
-                    
-                    <div class="col-sm-6">
-                        <div class="skill-bars">
-                           
-                            <div class="skill-bar-single">
-                                <h6>PHP<span class="float-right">95%</span></h6>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width:70%">
-                                    </div>
-                                </div>
-                            </div>
-                      
-
-                            
-                            <div class="skill-bar-single">
-                                <h6>MySQL<span class="float-right">90%</span></h6>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width:80%">
-                                    </div>
-                                </div>
-                            </div>
-                           
-                            <div class="skill-bar-single">
-                                <h6>HTML, CSS, Java Script, jQuery<span class="float-right">60%</span></h6>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width:60%">
-                                    </div>
-                                </div>
-                            </div>
-                            
-                        </div>
-                    </div> -->
-                    <!--End Skill Bars-->
-
-                    <!--Start Skill Bars-->
-                   <!--  <div class="col-sm-6">
-                        <div class="skill-bars">
-                             
-                            <div class="skill-bar-single">
-                                <h6>NationBuilder<span class="float-right">90%</span></h6>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width:90%">
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="skill-bar-single">
-                                <h6>Git, Bitbucket, JIRA, Trello <span class="float-right">65%</span></h6>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" style="width:65%">
-                                    </div>
-                                </div>
-                            </div>
-                             
-                            <div class="skill-bar-single">
-                                <h6>Ontraport API, Australian Medicare Claiming API<span class="float-right">85%</span></h6>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width:85%">
-                                    </div>
-                                </div>
-                            </div>
-                             
-                        </div>
-                    </div> -->
-                    <!--End Skill Bars-->
-                <!-- </div> --> 
-                <!--End Row-->
-            </div>
-            <!--End Container-->
-        </section>
-        <!--End Skill Area-->
-
-        <!--Start Services Area-->
-        <section id="services-area" class="bg-gray">
-            <!--Start Heading-->
-            <div class="heading text-center">
-                <h2>My Services</h2>
-            </div>
-            <!--End Heading-->
-
-            <!--Start Container-->
-            <div class="container">
-                <!--Start Row-->
-                <div class="row"> 
-                    <!--Start Service Single-->
-                    <div class="col-md-4 col-sm-6">
-                        <div class="service-single text-center">
-                            <i class="icofont icofont-dashboard-web"></i>
-                            <h5>CRM Portal</h5>
-                            <p>Manage your customer relationship management practices and programs. You may use a CRM portal to create a custom-branded system with varying levels of access for different types of users.</p>
-                        </div>
-                    </div>
-                    <!--End Service Single-->
-
-                    <!--Start Service Single-->
-                    <div class="col-md-4 col-sm-6">
-                        <div class="service-single text-center">
-                            <i class="icofont icofont-web"></i>
-                            <h5>Web Backend Portal</h5>
-                            <p>Admin portal help to manage website content, product management, order management and collect your client's feedback.</p>
-                        </div>
-                    </div>
-                    <!--End Service Single-->
-
-
-                     <!--Start Service Single-->
-                     <div class="col-md-4 col-sm-6">
-                        <div class="service-single text-center">
-                            <i class="icofont icofont-stock-mobile"></i>
-                            <h5>Mobile App API</h5>
-                            <p>Get complete service for your mobile app api and manage dynamic data for application. Also manage third party service api integration likes Payment gateway, sms and Email.</p>
-                        </div>
-                    </div>                     
-                </div>
-                <!--End Row-->
-            </div>
-            <!--End Container-->
-        </section>
-        <!--End Services Area-->
-
-        <!--Start Portfolio Area-->
-        <!--
-        <section id="portfolio-area"> 
-            <div class="heading text-center">
-                <h2>My Portfolio</h2>
-            </div> 
- 
-            <div class="container"> 
-                <div class="row">
-                    <div class="col-md-12">
-                        <div class="portfolio-menu text-center">
-                            <button class="active" data-filter="*">All</button>
-                            <button data-filter=".cat1">Design</button>
-                            <button data-filter=".cat2">Development</button>
-                            <button data-filter=".cat3">Marketing</button>
-                        </div>
-                    </div>
-                </div> 
-                <div class="portfolio-list"> 
-                    <div class="row"> 
-                        <div class="col-md-4 col-sm-6 grid-item cat1 cat2">
-                            <div class="portfolio-single">
-                                <img src="assets/images/portfolio-1.jpg" class="img-responsive" alt="Image">
-                                <div class="portfolio-overlay">
-                                    <div class="display-table">
-                                        <div class="table-cell">
-                                            <a class="popup-img" href="assets/images/portfolio-1.jpg"><i class="icofont icofont-plus"></i></a><a href="portfolio-details.html"><i class="icofont icofont-link"></i></a>
-                                            <h5>Web Design</h5>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> 
-                        <div class="col-md-4 col-sm-6 grid-item cat3">
-                            <div class="portfolio-single">
-                                <img src="assets/images/portfolio-2.jpg" class="img-responsive" alt="Image">
-                                <div class="portfolio-overlay">
-                                    <div class="display-table">
-                                        <div class="table-cell">
-                                            <a class="popup-img" href="assets/images/portfolio-2.jpg"><i class="icofont icofont-plus"></i></a><a href="portfolio-details.html"><i class="icofont icofont-link"></i></a>
-                                            <h5>Web Development</h5>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> 
-                        <div class="col-md-4 col-sm-6 grid-item cat1 cat3">
-                            <div class="portfolio-single">
-                                <img src="assets/images/portfolio-3.jpg" class="img-responsive" alt="Image">
-                                <div class="portfolio-overlay">
-                                    <div class="display-table">
-                                        <div class="table-cell">
-                                            <a class="popup-img" href="assets/images/portfolio-3.jpg"><i class="icofont icofont-plus"></i></a><a href="portfolio-details.html"><i class="icofont icofont-link"></i></a>
-                                            <h5>Marketing</h5>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> 
-                        <div class="col-md-4 col-sm-6 grid-item cat1 cat2">
-                            <div class="portfolio-single">
-                                <img src="assets/images/portfolio-4.jpg" class="img-responsive" alt="Image">
-                                <div class="portfolio-overlay">
-                                    <div class="display-table">
-                                        <div class="table-cell">
-                                            <a class="popup-img" href="assets/images/portfolio-4.jpg"><i class="icofont icofont-plus"></i></a><a href="portfolio-details.html"><i class="icofont icofont-link"></i></a>
-                                            <h5>Apps Development</h5>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> 
-                        <div class="col-md-4 col-sm-6 grid-item cat2 cat3">
-                            <div class="portfolio-single">
-                                <img src="assets/images/portfolio-5.jpg" class="img-responsive" alt="Image">
-                                <div class="portfolio-overlay">
-                                    <div class="display-table">
-                                        <div class="table-cell">
-                                            <a class="popup-img" href="assets/images/portfolio-5.jpg"><i class="icofont icofont-plus"></i></a><a href="portfolio-details.html"><i class="icofont icofont-link"></i></a>
-                                            <h5>Web Design</h5>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> 
-                        <div class="col-md-4 col-sm-6 grid-item cat1 cat2">
-                            <div class="portfolio-single">
-                                <img src="assets/images/portfolio-6.jpg" class="img-responsive" alt="Image">
-                                <div class="portfolio-overlay">
-                                    <div class="display-table">
-                                        <div class="table-cell">
-                                            <a class="popup-img" href="assets/images/portfolio-6.jpg"><i class="icofont icofont-plus"></i></a><a href="portfolio-details.html"><i class="icofont icofont-link"></i></a>
-                                            <h5>Graphic Design</h5>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div> 
-                    </div> 
-                </div> 
-            </div> 
-        </section> 
-        -->
-        <!--Start Call To Action Area-->
-        <section id="call-to-action" class="bg-gray">
-            <!--Start Container-->
-            <div class="container">
-                <!--Start Row-->
-                <div class="row">
-                    <!--Start Call To Action Content-->
-                    <div class="col-md-12">
-                        <div class="col-to-action-content text-center">
-                            <h2>Hire me for your project</h2>
-                            <a href="">Hire Me</a>
-                        </div>
-                    </div>
-                    <!--End Call To Action Content-->
-                </div>
-                <!--End Row-->
-            </div>
-            <!--End Container-->
-        </section>
-        <!--End Call To Action Area-->
-
-        <!--Start Testimonial Area-->
-        <section id="testimonial-area">
-            <!--Start Heading-->
-            <div class="heading text-center">
-                <h2>Client's Feedback</h2>
-            </div>
-            <!--End Heading-->
-
-            <!--Start Container-->
-            <div class="container">
-                <!--Start Row-->
-                <div class="row">
-                    <!--Start Testimonial Carousel-->
-                    <div class="col-md-6 col-md-offset-3">
-                        <div class="testimonial-carousel owl-carousel">
-                            <!--Start Testimonial Single-->
-                            <div class="testimonial-single">
-                                <div class="client-info text-center">
-                                    <img src="assets/images/client-1-ruhmesblaetter.jpg" class="img-responsive" alt="Image">
-                                    <h5>ruhmesblaetter</h5>
-                                    <p>Germany</p>
-                                </div>
-                                <div class="client-comment text-center">
-                                    <p>Very good! Outstanding experiance! <br> Perfect! I recommend the cooperation!</p>
-                                    <span><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i></span>
-                                </div>
-                            </div>
-                            <div class="testimonial-single">
-                                <div class="client-info text-center">
-                                    <img src="assets/images/client-etnostra.jpg" class="img-responsive" alt="Image">
-                                    <h5>etnostra</h5>
-                                    <p>Germany</p>
-                                </div>
-                                <div class="client-comment text-center">
-                                    <p>Very good! Thank you! </p>
-                                    <span><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i></span>
-                                </div>
-                            </div>
-                            <div class="testimonial-single">
-                                <div class="client-info text-center">
-                                    <img src="assets/images/client-1-ruhmesblaetter.jpg" class="img-responsive" alt="Image">
-                                    <h5>ruhmesblaetter</h5>
-                                    <p>Germany</p>
-                                </div>
-                                <div class="client-comment text-center">
-                                    <p>Very good professional. Working together is highly recommended. A Nationbuilder professional.</p>
-                                    <span><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i></span>
-                                </div>
-                            </div>
-                            <div class="testimonial-single">
-                                <div class="client-info text-center">
-                                    <img src="assets/images/client-1-ruhmesblaetter.jpg" class="img-responsive" alt="Image">
-                                    <h5>ruhmesblaetter</h5>
-                                    <p>Germany</p>
-                                </div>
-                                <div class="client-comment text-center">
-                                    <p>The cooperation works great. I recommend everyone to cooperate with Prahlad!</p>
-                                    <span><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i></span>
-                                </div>
-                            </div>
-                            <!--End Testimonial Single-->
-
-                            <!--Start Testimonial Single-->
-                            <div class="testimonial-single">
-                                <div class="client-info text-center">
-                                    <div class="img-placeholder img-responsive">IN</div>
-                                    <h5>innocreativeinc</h5>
-                                    <p>United States</p>
-                                </div>
-                                <div class="client-comment text-center">
-                                    <p>Exceptional work as always.</p>
-                                    <span><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i></span>
-                                </div>
-                            </div>
-                            <!--End Testimonial Single-->
-                            <!--Start Testimonial Single-->
-                            <div class="testimonial-single">
-                                <div class="client-info text-center">
-                                    <img src="assets/images/client-rockindrew88dem.jpg" class="img-responsive" alt="Image">
-                                    <h5>rockindrew88dem</h5>
-                                    <p>United States</p>
-                                </div>
-                                <div class="client-comment text-center">
-                                    <p>Good job, work was satisfactory.</p>
-                                    <span><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i></span>
-                                </div>
-                            </div>
-                            <!--End Testimonial Single-->
-
-                            <!--Start Testimonial Single-->
-                            <div class="testimonial-single">
-                                <div class="client-info text-center">
-                                    <img src="assets/images/client-jsullivan524.jpg" class="img-responsive" alt="Image">
-                                    <h5>jsullivan524</h5>
-                                    <p>United States</p>
-                                </div>
-                                <div class="client-comment text-center">
-                                    <p>Did a supper excellent job!!<br> They did an excellent job on my website. I am going to place more orders soon.</p>
-                                    <span><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i></span>
-                                </div>
-                            </div>
-                            <div class="testimonial-single">
-                                <div class="client-info text-center">
-                                    <img src="assets/images/client-markcramer261.jpg" class="img-responsive" alt="Image">
-                                    <h5>Mark Cramer</h5>
-                                    <p>United States</p>
-                                </div>
-                                <div class="client-comment text-center">
-                                    <p>They were excellent. Did great work. Communicated well</p>
-                                    <span><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i><i class="icofont icofont-star"></i></span>
-                                </div>
-                            </div>
-                            <!--End Testimonial Single-->
-                        </div>
-                    </div>
-                    <!--End Testimonial Carousel-->
-                </div>
-                <!--End Row-->
-            </div>
-            <!--End Container-->
-        </section>
-        <!--End Testimonial Area-->
-
-        <!--Start Blog Area-->
-        <!-- 
-            <section id="blog-area" class="bg-gray">
-            
-            <div class="heading text-center">
-                <h2>My Blog</h2>
-            </div>
-            
-
-            
-            <div class="container">
-                
-                <div class="row">
-                    
-                    <div class="col-md-4">
-                        <div class="blog-post-single">
-                            <div class="post-media">
-                                <a href="blog-details.html"><img src="assets/images/blog-1.jpg" class="img-responsive" alt="Image"></a>
-                            </div>
-                            <div class="post-details">
-                                <div class="post-meta">
-                                    <h2 class="m-0"><a href="blog-details.html">Web Template Customization</a></h2>
-                                    <p><a href=""><i class="icofont icofont-user"></i> Admin</a><small>&#124;</small><a href=""><i class="icofont icofont-calendar"></i> 22 Feb, 2018</a></p>
-                                </div>
-                                <div class="post-content">
-                                    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis. Suspendisse urna nibh.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-
-                    
-                    <div class="col-md-4">
-                        <div class="blog-post-single">
-                            <div class="post-media">
-                                <a href="blog-details.html"><img src="assets/images/blog-2.jpg" class="img-responsive" alt="Image"></a>
-                            </div>
-                            <div class="post-details">
-                                <div class="post-meta">
-                                    <h2 class="m-0"><a href="">WordPress Theme Development</a></h2>
-                                    <p><a href=""><i class="icofont icofont-user"></i> Admin</a><small>&#124;</small><a href=""><i class="icofont icofont-calendar"></i> 24 Feb, 2018</a></p>
-                                </div>
-                                <div class="post-content">
-                                    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis. Suspendisse urna nibh.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-
-                    
-                    <div class="col-md-4">
-                        <div class="blog-post-single">
-                            <div class="post-media">
-                                <a href="blog-details.html"><img src="assets/images/blog-3.jpg" class="img-responsive" alt="Image"></a>
-                            </div>
-                            <div class="post-details">
-                                <div class="post-meta">
-                                    <h2 class="m-0"><a href="blog-details.html">Theme Modification Tips</a></h2>
-                                    <p><a href=""><i class="icofont icofont-user"></i> Admin</a><small>&#124;</small><a href=""><i class="icofont icofont-calendar"></i> 26 Feb, 2018</a></p>
-                                </div>
-                                <div class="post-content">
-                                    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis. Suspendisse urna nibh.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                </div>
-                
-
-                
-                <div class="browse-more-btn text-center">
-                    <a href="blog.html">Browse More</a>
-                </div>
-            </div>
-            
-            </section> 
-            -->
-        <!--End Blog Area-->
-
-        <!--Start Contact Area-->
-        <section id="contact-area">
-            <!--Start Heading-->
-            <div class="heading text-center">
-                <h2>Contact With Me</h2>
-            </div>
-            <!--End Heading-->
-
-            <!--Start Container-->
-            <div class="container">
-                <!--Start Row-->
-                <div class="row">
-                    <!--Start Contact Form-->
-                    <div class="col-md-8 col-md-offset-2">
-                        <div class="contact-form">
-                            <form action="#" method="post">
-                                <div class="col-md-6">
-                                    <div class="form-group">
-                                        <input type="text" class="form-control" placeholder="Name">
-                                    </div>
-                                </div>
-                                <div class="col-md-6">
-                                    <div class="form-group">
-                                        <input type="email" class="form-control" placeholder="Email">
-                                    </div>
-                                </div>
-                                <div class="col-md-12">
-                                    <div class="form-group">
-                                        <input type="text" class="form-control" placeholder="Subject">
-                                    </div>
-                                </div>
-                                <div class="col-md-12">
-                                    <div class="form-group">
-                                        <textarea class="form-control" cols="30" rows="10"></textarea>
-                                        <div class="submit-btn"><button class="submit-btn" type="submit">Submit</button></div>
-                                    </div>
-                                </div>
-                            </form>
-                        </div>
-                    </div>
-                    <!--End Contact Form-->
-                </div>
-                <!--End Row-->
-            </div>
-            <!--End Container-->
-        </section>
-        <!--End Contact Area-->
-
-        <!--Start Footer-->
-        <footer id="footer" class="bg-gray text-center">
-            <p>&copy; Copy 2023. All Rights Reserved</p>
-
-            <!--Start Click To Top-->
-            <div class="totop">
-                <a href="#header"><i class="icofont icofont-simple-up"></i></a>
-            </div>
-            <!--End Click To Top-->
-        </footer>
-        <!--End Footer-->
+          </li>
+        </ol>
+      </div>
     </div>
-    <!--End Body Wrap-->
+  </section>
 
-    <!--jQuery JS-->
-    <script src="assets/js/jquery.min.js"></script>
-    <!--Bootstrap JS-->
-    <script src="assets/js/bootstrap.min.js"></script>
-    <!--Magnic PopUp JS-->
-    <script src="assets/js/magnific-popup.min.js"></script>
-    <!--Isotope JS-->
-    <script src="assets/js/isotope.min.js"></script>
-    <!--Image Loded JS-->
-    <script src="assets/js/images-loded.min.js"></script>
-    <!--Owl Carousel JS-->
-    <script src="assets/js/owl.carousel.min.js"></script>
-    <!--Animated Headline JS-->
-    <script src="assets/js/animated-headline.js"></script>
-    <!--Bootsnav JS-->
-    <script src="assets/js/bootsnav.js"></script>
-    <!--Main JS-->
-    <script src="assets/js/custom.js"></script>
+  <section id="skills">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">03 · Skills</p>
+        <h2>The tools I reach for.</h2>
+      </div>
+      <div class="skills">
+        <div class="card">
+          <h3>Backend</h3>
+          <ul class="tags">
+            <li>PHP</li><li>Laravel</li><li>CodeIgniter</li><li>Custom MVC</li><li>Node.js</li><li>Express.js</li><li>MySQL</li><li>MongoDB</li><li>Database design</li><li>Big Data</li><li>JSON</li><li>AJAX</li><li>Web Services</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Frontend</h3>
+          <ul class="tags">
+            <li>HTML / CSS</li><li>JavaScript</li><li>jQuery</li><li>React.js</li><li>Next.js</li><li>WordPress</li><li>NationBuilder</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Integrations</h3>
+          <ul class="tags">
+            <li>Razorpay</li><li>PayPal</li><li>JusPay</li><li>Payment gateways</li><li>Ontraport</li><li>HubSpot</li><li>Medicare claiming</li><li>SMS &amp; email APIs</li><li>BigQuery</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Cloud &amp; workflow</h3>
+          <ul class="tags">
+            <li>AWS EC2</li><li>S3</li><li>SES</li><li>CloudFront</li><li>Git</li><li>GitHub</li><li>Bitbucket</li><li>Jira</li><li>Trello</li><li>Docker</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">04 · Services</p>
+        <h2>What I build for clients.</h2>
+      </div>
+      <ol class="index">
+        <li>
+          <span class="n">01</span>
+          <div>
+            <h3>CRM portals</h3>
+            <p>Custom customer and lead management portals for your team.</p>
+          </div>
+        </li>
+        <li>
+          <span class="n">02</span>
+          <div>
+            <h3>Web backend portals</h3>
+            <p>Admin panels to manage content, products, orders and client feedback without touching code.</p>
+          </div>
+        </li>
+        <li>
+          <span class="n">03</span>
+          <div>
+            <h3>Mobile app APIs</h3>
+            <p>Backend APIs for mobile apps, including third-party payments, SMS and email.</p>
+          </div>
+        </li>
+        <li>
+          <span class="n">04</span>
+          <div>
+            <h3>Payment and third-party integrations</h3>
+            <p>Gateway setup and API connections to marketing, CRM and claims platforms.</p>
+          </div>
+        </li>
+      </ol>
+      <div class="stack" style="margin-top:56px">
+        <div class="card"><h3>Hosting &amp; delivery</h3><p>AWS setup across EC2, S3, SES and CloudFront.</p></div>
+        <div class="card"><h3>Data &amp; reporting</h3><p>Database design in MySQL and MongoDB, and experience with BigQuery.</p></div>
+        <div class="card"><h3>Version control</h3><p>Git, GitHub and Bitbucket for code history, review and handover.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="label">05 · Contact</p>
+      <h2 style="margin-top:22px">Have a project in mind? <em>Let's talk.</em></h2>
+      <div class="links">
+        <a href="mailto:prahlad2200@gmail.com"><span><small>Email</small>prahlad2200@gmail.com</span><span class="arrow">→</span></a>
+        <a href="https://wa.me/919725114483" target="_blank" rel="noopener"><span><small>WhatsApp</small>+91 97251 14483</span><span class="arrow">→</span></a>
+        <a href="https://www.linkedin.com/in/prahlad-makwana-3b858767/" target="_blank" rel="noopener"><span><small>LinkedIn</small>Prahlad Makwana</span><span class="arrow">→</span></a>
+        <a href="https://www.fiverr.com/pmakwana0203" target="_blank" rel="noopener"><span><small>Fiverr</small>pmakwana0203</span><span class="arrow">→</span></a>
+        <a href="https://www.facebook.com/prahlad.makawana" target="_blank" rel="noopener"><span><small>Facebook</small>prahlad.makawana</span><span class="arrow">→</span></a>
+        <a href="assets/cv.pdf" target="_blank" rel="noopener"><span><small>Resume</small>Download CV (PDF)</span><span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Prahlad Makwana · Ahmedabad, India</span>
+    <span>Built with plain HTML, CSS and JavaScript</span>
+  </div>
+</footer>
 
 </body>
-
 </html>
